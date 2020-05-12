@@ -1,5 +1,3 @@
-# Config
-
 The config file is `config.yml`
 
 ### language
